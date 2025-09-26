@@ -75,8 +75,7 @@ export default function FeaturedTours() {
         {/* View All Tours Button */}
         <div className="text-center">
           <Button 
-            size="lg"
-            className="bg-[hsl(25_95%_55%)] hover:bg-[hsl(25_95%_50%)] text-white px-8"
+            className="bg-[hsl(45_100%_60%)] hover:bg-[hsl(45_100%_55%)] text-white px-6"
             data-testid="button-view-all-tours"
           >
             View All Tours

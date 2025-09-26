@@ -133,7 +133,8 @@ export default function Footer() {
                 data-testid="input-newsletter-email"
               />
               <Button 
-                className="w-full bg-[hsl(25_95%_55%)] hover:bg-[hsl(25_95%_50%)] text-white"
+                size="sm"
+                className="w-full bg-[hsl(45_100%_60%)] hover:bg-[hsl(45_100%_55%)] text-white"
                 data-testid="button-subscribe"
               >
                 Subscribe

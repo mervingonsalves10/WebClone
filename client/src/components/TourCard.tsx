@@ -116,7 +116,7 @@ export default function TourCard({
           </div>
           <div className="flex items-center gap-2">
             <span 
-              className="text-2xl font-bold text-[hsl(25_95%_55%)]"
+              className="text-2xl font-bold text-[hsl(45_100%_60%)]"
               data-testid={`tour-price-${id}`}
             >
               {price}
@@ -131,7 +131,8 @@ export default function TourCard({
 
         {/* CTA Button */}
         <Button 
-          className="bg-[hsl(210_85%_35%)] hover:bg-[hsl(210_85%_30%)]"
+          size="sm"
+          className="bg-[hsl(220_85%_45%)] hover:bg-[hsl(220_85%_40%)]"
           data-testid={`button-view-details-${id}`}
         >
           View Details

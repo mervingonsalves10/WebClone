@@ -63,8 +63,7 @@ export default function TestimonialsSection() {
         <div className="text-center">
           <Button 
             variant="outline" 
-            size="lg"
-            className="px-8"
+            className="px-6"
             data-testid="button-view-all-reviews"
           >
             View All Reviews

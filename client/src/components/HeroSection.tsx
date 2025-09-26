@@ -34,31 +34,28 @@ export default function HeroSection() {
         {/* Action Buttons */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Button 
-            size="lg" 
-            className="bg-[hsl(25_95%_55%)] hover:bg-[hsl(25_95%_50%)] text-white font-semibold px-8 py-6 text-lg"
+            className="bg-[hsl(45_100%_60%)] hover:bg-[hsl(45_100%_55%)] text-white font-semibold px-6 py-3"
             data-testid="button-view-tours"
           >
-            <Calendar className="mr-2 h-5 w-5" />
+            <Calendar className="mr-2 h-4 w-4" />
             View Upcoming Tours
           </Button>
           
           <Button 
-            size="lg" 
             variant="outline" 
-            className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20 font-semibold px-8 py-6 text-lg"
+            className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20 font-semibold px-6 py-3"
             data-testid="button-choose-destination"
           >
-            <MapPin className="mr-2 h-5 w-5" />
+            <MapPin className="mr-2 h-4 w-4" />
             Choose Destination
           </Button>
           
           <Button 
-            size="lg" 
             variant="outline" 
-            className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20 font-semibold px-8 py-6 text-lg"
+            className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20 font-semibold px-6 py-3"
             data-testid="button-send-inquiry"
           >
-            <Send className="mr-2 h-5 w-5" />
+            <Send className="mr-2 h-4 w-4" />
             Send Inquiry
           </Button>
         </div>
