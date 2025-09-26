@@ -21,10 +21,10 @@ export default function WhyChooseSection() {
           </p>
         </div>
 
-        {/* Two Column Layout with Boxes */}
-        <div className="grid md:grid-cols-2 gap-8">
+        {/* Two Column Layout with Boxes - Mobile Horizontal Scroll */}
+        <div className="flex md:grid md:grid-cols-2 gap-8 overflow-x-auto md:overflow-x-visible snap-x snap-mandatory md:snap-none pb-4 md:pb-0">
           {/* Domestic Tours Box */}
-          <div className="bg-card border border-card-border rounded-lg p-8 text-center shadow-sm hover-elevate" data-testid="domestic-tours-section">
+          <div className="bg-card border border-card-border rounded-lg p-8 text-center shadow-sm hover-elevate min-w-[300px] md:min-w-0 snap-center" data-testid="domestic-tours-section">
             <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
               <MapPin className="h-8 w-8 text-primary" />
             </div>
@@ -68,7 +68,7 @@ export default function WhyChooseSection() {
           </div>
 
           {/* International Tours Box */}
-          <div className="bg-card border border-card-border rounded-lg p-8 text-center shadow-sm hover-elevate" data-testid="international-tours-section">
+          <div className="bg-card border border-card-border rounded-lg p-8 text-center shadow-sm hover-elevate min-w-[300px] md:min-w-0 snap-center" data-testid="international-tours-section">
             <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
               <Plane className="h-8 w-8 text-[hsl(45_100%_60%)]" />
             </div>

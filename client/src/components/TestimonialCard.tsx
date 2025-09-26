@@ -39,7 +39,7 @@ export default function TestimonialCard({
   const initials = name.split(' ').map(n => n[0]).join('').toUpperCase();
 
   return (
-    <Card className="h-full" data-testid={`testimonial-${id}`}>
+    <Card className="h-full min-w-[280px] md:min-w-0 snap-center" data-testid={`testimonial-${id}`}>
       <CardContent className="p-6">
         {/* Header with avatar and rating */}
         <div className="flex items-start justify-between mb-4">

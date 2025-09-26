@@ -1,6 +1,7 @@
 import { Mail, Phone, MapPin, Facebook, Instagram, Youtube } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import logoImage from "@assets/Untitled design (2)_1758908332369.png";
 
 export default function Footer() {
   return (
@@ -10,10 +11,15 @@ export default function Footer() {
           {/* Company Info */}
           <div className="lg:col-span-1" data-testid="footer-company-info">
             <div className="flex items-center mb-4">
-              <div className="w-10 h-10 bg-primary rounded-full flex items-center justify-center mr-3">
-                <span className="text-white font-bold text-sm">IG</span>
+              <img 
+                src={logoImage} 
+                alt="IndoGlobal Tours" 
+                className="h-12 w-auto mr-3 brightness-0 invert"
+              />
+              <div>
+                <h3 className="text-xl font-bold">IndoGlobal Tours</h3>
+                <p className="text-sm text-gray-400">Dream. Explore. Discover.</p>
               </div>
-              <h3 className="text-xl font-bold">IndoGlobal Tours</h3>
             </div>
             
             <p className="text-gray-300 mb-6 leading-relaxed">
