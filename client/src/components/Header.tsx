@@ -55,47 +55,46 @@ export default function Header() {
             </a>
           </nav>
 
-          {/* Mobile menu button */}
+          {/* Hamburger menu button */}
           <Button 
             variant="ghost" 
             size="icon" 
-            className="md:hidden"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            data-testid="button-mobile-menu"
+            data-testid="button-hamburger-menu"
           >
             {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </Button>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Hamburger Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden border-t bg-white/70 backdrop-blur-md">
+          <div className="border-t bg-white/70 backdrop-blur-md">
             <div className="px-4 py-4 space-y-3">
               <a 
                 href="#" 
                 className="block text-foreground hover:text-primary font-medium transition-colors"
-                data-testid="mobile-nav-upcoming-tours"
+                data-testid="hamburger-nav-upcoming-tours"
               >
                 Upcoming Tours
               </a>
               <a 
                 href="#" 
                 className="block text-muted-foreground hover:text-primary font-medium transition-colors"
-                data-testid="mobile-nav-destinations"
+                data-testid="hamburger-nav-destinations"
               >
                 Destinations
               </a>
               <a 
                 href="#" 
                 className="block text-muted-foreground hover:text-primary font-medium transition-colors"
-                data-testid="mobile-nav-gallery"
+                data-testid="hamburger-nav-gallery"
               >
                 Gallery
               </a>
               <a 
                 href="#" 
                 className="block text-muted-foreground hover:text-primary font-medium transition-colors"
-                data-testid="mobile-nav-reviews"
+                data-testid="hamburger-nav-reviews"
               >
                 Reviews
               </a>
