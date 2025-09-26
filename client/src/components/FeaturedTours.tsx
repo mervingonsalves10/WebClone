@@ -65,21 +65,13 @@ export default function FeaturedTours() {
           </p>
         </div>
 
-        {/* Tour Cards Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        {/* Tour Cards Grid - Mobile Horizontal Scroll */}
+        <div className="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 overflow-x-auto md:overflow-x-visible snap-x snap-mandatory md:snap-none pb-4 md:pb-0">
           {tours.map((tour) => (
-            <TourCard key={tour.id} {...tour} />
+            <div key={tour.id} className="min-w-[320px] md:min-w-0 snap-center">
+              <TourCard {...tour} />
+            </div>
           ))}
-        </div>
-
-        {/* View All Tours Button */}
-        <div className="text-center">
-          <Button 
-            className="bg-[hsl(45_100%_60%)] hover:bg-[hsl(45_100%_55%)] text-white px-6"
-            data-testid="button-view-all-tours"
-          >
-            View All Tours
-          </Button>
         </div>
       </div>
     </section>

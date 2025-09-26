@@ -14,7 +14,7 @@ export default function Footer() {
               <img 
                 src={logoImage} 
                 alt="IndoGlobal Tours" 
-                className="h-12 w-auto mr-3 brightness-0 invert"
+                className="h-12 w-auto mr-3"
               />
               <div>
                 <h3 className="text-xl font-bold">IndoGlobal Tours</h3>

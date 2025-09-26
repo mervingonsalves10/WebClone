@@ -7,7 +7,7 @@ export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <header className="bg-white/80 backdrop-blur-md shadow-sm border-b sticky top-0 z-50">
+    <header className="bg-white/50 backdrop-blur-md shadow-sm border-b sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -69,7 +69,7 @@ export default function Header() {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden border-t bg-white/90 backdrop-blur-md">
+          <div className="md:hidden border-t bg-white/70 backdrop-blur-md">
             <div className="px-4 py-4 space-y-3">
               <a 
                 href="#" 
